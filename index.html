@@ -5043,8 +5043,8 @@ function skinModel(kind, o){
 }
 /* em: 逆光でも暗く沈まない程度の下駄 / tint: 色の明るさ / metal: 景色を映す材質と強さ */
 var SKINS = {
-  ehabumi: skinModel('ehabumi', {run:SKIN_RUN, data:'EHABUMI_GLB', url:'models/ehabumi.glb?v=2.0', em:{EB_face:0.26, EB_face_lid:0.26, EB_costume:0.25, EB_veil:0.16, EB_strand:0.16}, tint:{}, metal:{EB_costume:1.1}}),
-  ouga:    skinModel('ouga',    {run:8.6, data:'OUGA_GLB', url:'models/ouga.glb?v=2.0', em:{OG_face:0.22, OG_face_lid:0.22, OG_body:0.26, OG_cloth:0.13, OG_trim:0.14}, tint:{OG_cloth:0.8, OG_trim:0.9, OG_body:0.94, OG_face:0.94, OG_face_lid:0.94}, metal:{OG_body:1.15, OG_trim:0.9}}),
+  ehabumi: skinModel('ehabumi', {run:SKIN_RUN, data:'EHABUMI_GLB', url:'models/ehabumi.glb?v=2.0.1', em:{EB_face:0.26, EB_face_lid:0.26, EB_costume:0.25, EB_veil:0.16, EB_strand:0.16}, tint:{}, metal:{EB_costume:1.1}}),
+  ouga:    skinModel('ouga',    {run:8.6, data:'OUGA_GLB', url:'models/ouga.glb?v=2.0.1', em:{OG_face:0.22, OG_face_lid:0.22, OG_body:0.26, OG_cloth:0.13, OG_trim:0.14}, tint:{OG_cloth:0.8, OG_trim:0.9, OG_body:0.94, OG_face:0.94, OG_face_lid:0.94}, metal:{OG_body:1.15, OG_trim:0.9}}),
   chan:    skinModel('chan', {scale:2.6, data:'CHAN_GLB', url:'models/ehabumi_chan.glb?v=2.0', em:{EhabumiChan:0.3}, tint:{EhabumiChan:0.76}, metal:{EhabumiChan:0.7}})
 };
 try{ if(localStorage.getItem(SKIN_KEY)==='old') SKIN.mode = 'old'; }catch(e){}
